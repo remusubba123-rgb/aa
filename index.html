@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Love You Karma Yangdon</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+      overflow: hidden;
+      font-family: 'Arial', sans-serif;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-align: center;
+      animation: blink 1s infinite;
+    }
+
+    .red {
+      color: red;
+    }
+
+    .pink {
+      color: hotpink;
+    }
+
+    @keyframes blink {
+      0% { opacity: 1; }
+      50% { opacity: 0.3; }
+      100% { opacity: 1; }
+    }
+
+    /* Floating flowers */
+    .flower {
+      position: absolute;
+      font-size: 2rem;
+      animation: float 8s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+      }
+      10% { opacity: 1; }
+      100% {
+        transform: translateY(-10vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>
+    <span class="red">I Love You</span><br>
+    <span class="pink">Karma Yangdon</span>
+  </h1>
+
+  <!-- Flowers -->
+  <div class="flower" style="left:10%; animation-delay:0s;">🌸</div>
+  <div class="flower" style="left:25%; animation-delay:2s;">🌺</div>
+  <div class="flower" style="left:40%; animation-delay:4s;">🌷</div>
+  <div class="flower" style="left:60%; animation-delay:1s;">🌹</div>
+  <div class="flower" style="left:75%; animation-delay:3s;">🌼</div>
+  <div class="flower" style="left:90%; animation-delay:5s;">💐</div>
+
+</body>
+</html>
